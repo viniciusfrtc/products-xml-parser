@@ -1,5 +1,7 @@
 export const ONE_MB = 1_048_576;
 export const FIVE_MB = 5 * ONE_MB;
+export const EMPTY_ARRAY_SIZE = 2;
+export const COMMA_SIZE = 1;
 export const ITEM_TAG = "item";
 
 export const TAG_TO_PROPERTY: Record<string, "id" | "title" | "description"> = {
