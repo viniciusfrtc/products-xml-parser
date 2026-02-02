@@ -84,12 +84,8 @@ describe("createParser", () => {
       ["g:id", "id", "g-id"],
       ["title", "title", "plain-title"],
       ["g:title", "title", "g-title"],
-      ["structured_title", "title", "structured-title"],
-      ["g:structured_title", "title", "g-structured-title"],
       ["description", "description", "plain-desc"],
       ["g:description", "description", "g-desc"],
-      ["structured_description", "description", "structured-desc"],
-      ["g:structured_description", "description", "g-structured-desc"],
     ];
 
     it.each(cases)(

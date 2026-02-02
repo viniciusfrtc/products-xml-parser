@@ -9,12 +9,8 @@ export const TAG_TO_PROPERTY: Record<string, "id" | "title" | "description"> = {
   "g:id": "id",
   title: "title",
   "g:title": "title",
-  structured_title: "title",
-  "g:structured_title": "title",
   description: "description",
   "g:description": "description",
-  structured_description: "description",
-  "g:structured_description": "description",
 };
 
 export const MAX_LENGTH = {
